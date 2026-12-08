@@ -7,9 +7,12 @@
   },
   "scripts": {
     "dev": "astro dev",
+    "prebuild": "node scripts/sync-github-timeline.mjs --soft",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "timeline:sync": "node scripts/sync-github-timeline.mjs",
+    "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "@ai-sdk/openai": "^3.0.71",

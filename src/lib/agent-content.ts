@@ -22,6 +22,8 @@ import {
 } from '../crashout';
 import { PROJECTS } from '../projects';
 import { TIMELINE } from '../timeline';
+import { GITHUB_TIMELINE } from '../github-timeline';
+import { formatMonthYear, formatYearStats } from './github-timeline';
 import { X_ARTICLES, xArticleUrl } from '../x-articles';
 import { GITHUB_SNAPSHOT } from './github-snapshot';
 import { assistantApiDocs } from './assistant';
@@ -124,6 +126,7 @@ export async function buildSiteJson() {
         home_md: absoluteUrl('/index.md'),
         musings_md: absoluteUrl('/blog.md'),
         crashout_md: absoluteUrl('/benchmarks/crashout.md'),
+        timeline_md: absoluteUrl('/timeline.md'),
         rss: absoluteUrl('/rss.xml'),
       },
     },
@@ -197,6 +200,7 @@ export async function buildSiteJson() {
     },
     pages: [
       { path: '/', markdown: '/index.md', summary: 'Bio, timeline, and selected projects.' },
+      { path: '/timeline', markdown: '/timeline.md', summary: 'Year-by-year life events from public GitHub data.' },
       { path: '/blog', markdown: '/blog.md', summary: 'Musings archive.' },
       ...posts.map((post) => ({
         path: `/blog/${post.id}`,
@@ -237,6 +241,7 @@ ${mdLink('llms-full.txt', '/llms-full.txt', 'Concatenated markdown of every publ
 ## Pages
 
 ${mdLink('Home', '/index.md', 'Bio, timeline, and selected projects.')}
+${mdLink('Timeline', '/timeline.md', 'Year-by-year life events, first merged PRs per project, and launches, from public GitHub data.')}
 ${mdLink('Musings', '/blog.md', 'Writing index with markdown links to each post.')}
 ${mdLink('CrashoutBench', '/benchmarks/crashout.md', 'Leaderboard, takes, receipts, and method as tables and prose.')}
 
@@ -281,6 +286,37 @@ Code in the open. ${GITHUB_SNAPSHOT.contributions.totalContributions} contributi
 ${PROJECTS_INTRO} For everything else, see [GitHub](${SITE.github}).
 
 ${projects}
+`;
+}
+
+export function buildTimelineMarkdown(): string {
+  const { totals, years, profileUrl, generatedAt } = GITHUB_TIMELINE;
+  const n = (value: number) => value.toLocaleString('en-US');
+  const blocks = years.map((year) => {
+    const events = year.events.map((event) => {
+      const title = event.url ? `[${event.title}](${event.url})` : event.title;
+      const tags = event.tags.length > 0 ? ` (${event.tags.join(', ')})` : '';
+      const detail = event.detail ? ` ${event.detail}` : '';
+      const prs =
+        event.prs.length > 1
+          ? `\n${event.prs.map((pr) => `  - ${pr.date} [${pr.repo}#${pr.number}](${pr.url}) ${pr.title}`).join('\n')}`
+          : '';
+      return `- **${event.when}** · ${event.label} · ${title}${tags}.${detail}${prs}`;
+    });
+    return `## ${year.year}\n\n${formatYearStats(year)}\n\n${events.join('\n') || '- Nothing new on the public record.'}`;
+  });
+
+  return `# Timeline
+
+Life events year by year, built from public GitHub data (${profileUrl}) plus dated career entries. Upstream events mark the first PR merged into each project; every merged PR to that project is listed under it.
+
+- On GitHub since: ${formatMonthYear(totals.since)}
+- Contributions: ${n(totals.contributions)}
+- Upstream PRs merged: ${n(totals.mergedPrs)} across ${n(totals.owners)} projects
+- Public repos: ${n(totals.repos)}
+- Data as of: ${generatedAt.slice(0, 10)}
+
+${blocks.join('\n\n')}
 `;
 }
 
@@ -425,6 +461,7 @@ Limits: 24 messages, 2000 characters per user turn, and 12 assistant calls per m
 | ${absoluteUrl('/api/ask')} | JSON or text | On-site assistant. GET \`?q=\` or POST \`{"q":"..."}\` |
 | ${absoluteUrl('/api/chat')} | JSON or text stream | Multi-turn assistant. POST messages. |
 | ${absoluteUrl('/index.md')} | markdown | Home |
+| ${absoluteUrl('/timeline.md')} | markdown | Year-by-year timeline from GitHub |
 | ${absoluteUrl('/blog.md')} | markdown | Musings index |
 | ${SITE.url}/blog/{slug}.md | markdown | One musing |
 | ${absoluteUrl('/benchmarks/crashout.md')} | markdown | CrashoutBench as tables |
@@ -454,6 +491,10 @@ ${embedSection(buildHomeMarkdown(), 'About')}
 
 ---
 
+${embedSection(buildTimelineMarkdown(), 'Timeline')}
+
+---
+
 ${embedSection(await buildBlogIndexMarkdown(), 'Musings')}
 
 ---
@@ -472,6 +513,7 @@ export async function buildLlmsFullTxt(): Promise<string> {
   const posts = await getPublishedPosts();
   const parts = [
     buildHomeMarkdown(),
+    buildTimelineMarkdown(),
     await buildBlogIndexMarkdown(),
     ...posts.map((post) => buildPostMarkdown(post)),
     buildCrashoutMarkdown(),

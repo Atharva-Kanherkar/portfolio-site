@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { GITHUB_TIMELINE } from '../github-timeline';
+import { formatMonthYear, yearStatParts } from '../lib/github-timeline';
+import '../styles/github-timeline.css';
+
+export const prerender = true;
+
+const { totals, years, profileUrl, generatedAt } = GITHUB_TIMELINE;
+const n = (value: number) => value.toLocaleString('en-US');
+const updated = new Date(generatedAt).toLocaleDateString('en-US', {
+  month: 'short',
+  day: 'numeric',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+---
+
+<BaseLayout
+  title="Timeline"
+  description="Year by year: life events, first merged PRs to open-source projects, and things built, pulled from public GitHub data."
+>
+  <article class="gt container container--wide">
+    <header class="gt__hero fade-in fade-in--2">
+      <h1 class="gt__title">Timeline</h1>
+      <p class="gt__lede">
+        Life, mostly as GitHub saw it. The first PR merged into each project I contribute to, the repos worth
+        remembering, and the few things that happened off the keyboard. Built from public GitHub data and refreshed
+        on every deploy.
+      </p>
+      <dl class="gt__totals">
+        <div><dt>contributions</dt><dd>{n(totals.contributions)}</dd></div>
+        <div><dt>upstream PRs merged</dt><dd>{n(totals.mergedPrs)}</dd></div>
+        <div><dt>projects contributed to</dt><dd>{n(totals.owners)}</dd></div>
+        <div><dt>public repos</dt><dd>{n(totals.repos)}</dd></div>
+      </dl>
+      <p class="gt__source">
+        On <a href={profileUrl}>GitHub</a> since {formatMonthYear(totals.since)}. Data as of {updated}.
+      </p>
+    </header>
+
+    {
+      years.map((year, i) => (
+        <section class={`gt-year fade-in fade-in--${Math.min(i + 3, 4)}`} aria-labelledby={`year-${year.year}`}>
+          <header class="gt-year__head">
+            <h2 id={`year-${year.year}`} class="gt-year__label">
+              {year.year}
+            </h2>
+            <ul class="gt-year__stats">
+              {yearStatParts(year).map((part) => (
+                <li>{part}</li>
+              ))}
+            </ul>
+          </header>
+
+          {year.events.length > 0 ? (
+            <ol class="timeline gt-year__events">
+              {year.events.map((event) => (
+                <li class={`timeline__item gt-event gt-event--${event.kind}`}>
+                  <div class="timeline__marker" aria-hidden="true">
+                    <span class="timeline__dot" />
+                  </div>
+                  <div class="timeline__content">
+                    <p class="gt-event__meta">
+                      <time datetime={event.date}>{event.when}</time>
+                      <span class="gt-event__kind">{event.label}</span>
+                      {event.tags.map((tag) => (
+                        <span class="gt-tag">{tag}</span>
+                      ))}
+                    </p>
+                    <p class="timeline__title">
+                      {event.url ? <a href={event.url}>{event.title}</a> : event.title}
+                    </p>
+                    {event.detail && <p class="timeline__desc">{event.detail}</p>}
+                    {event.prs.length > 1 && (
+                      <details class="gt-prs">
+                        <summary>All {event.prs.length} merged PRs</summary>
+                        <ul>
+                          {event.prs.map((pr) => (
+                            <li>
+                              <time datetime={pr.date}>{pr.date}</time>
+                              <a href={pr.url}>
+                                {pr.repo.split('/')[1]} #{pr.number}
+                              </a>
+                              <span>{pr.title}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <p class="gt-year__quiet">Heads down. Nothing new on the public record this year.</p>
+          )}
+        </section>
+      ))
+    }
+  </article>
+</BaseLayout>

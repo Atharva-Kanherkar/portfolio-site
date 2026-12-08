@@ -38,6 +38,8 @@ export function markdownPathFor(pathname: string): string | null {
       return '/for-agents.md';
     case '/benchmarks/crashout':
       return '/benchmarks/crashout.md';
+    case '/timeline':
+      return '/timeline.md';
     default:
       if (path.startsWith('/blog/')) return `${path}.md`;
       return null;

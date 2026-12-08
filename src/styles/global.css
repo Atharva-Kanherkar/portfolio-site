@@ -1066,7 +1066,12 @@ article.container {
 
 @media (max-width: 540px) {
   .site-nav {
-    gap: 1.25rem;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.1rem;
+  }
+
+  .site-nav a {
+    white-space: nowrap;
   }
 
   .chat-toggle {

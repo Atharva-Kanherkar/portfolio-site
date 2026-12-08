@@ -1,0 +1,837 @@
+{
+  "login": "Atharva-Kanherkar",
+  "profileUrl": "https://github.com/Atharva-Kanherkar",
+  "joinedAt": "2023-08-16T17:50:11Z",
+  "generatedAt": "2026-12-08T09:03:45.693Z",
+  "contributionsByYear": {
+    "2023": 27,
+    "2024": 107,
+    "2025": 809,
+    "2026": 12193
+  },
+  "mergedPrs": [
+    {
+      "repo": "OpenChemistry/avogadrolibs",
+      "number": 1395,
+      "title": "  Migrated type defs and changed const to constexpr",
+      "url": "https://github.com/OpenChemistry/avogadrolibs/pull/1395",
+      "mergedAt": "2023-10-28T12:57:42Z"
+    },
+    {
+      "repo": "PalisadoesFoundation/talawa-api",
+      "number": 1785,
+      "title": "feat : Creating support for Event Agendas, part1 : Agenda Category CRUD",
+      "url": "https://github.com/PalisadoesFoundation/talawa-api/pull/1785",
+      "mergedAt": "2024-02-14T17:06:38Z"
+    },
+    {
+      "repo": "PalisadoesFoundation/talawa-api",
+      "number": 1952,
+      "title": "feat : Creating support for event agendas : Agenda Item CRUD",
+      "url": "https://github.com/PalisadoesFoundation/talawa-api/pull/1952",
+      "mergedAt": "2024-03-06T19:06:10Z"
+    },
+    {
+      "repo": "PalisadoesFoundation/talawa-api",
+      "number": 1960,
+      "title": "feat : Creating support for event agendas : Agenda Section CRUD",
+      "url": "https://github.com/PalisadoesFoundation/talawa-api/pull/1960",
+      "mergedAt": "2024-03-12T13:53:49Z"
+    },
+    {
+      "repo": "PalisadoesFoundation/talawa-api",
+      "number": 2032,
+      "title": "feat : Update thedevelop-userTypeFix branch with the latest features from develop",
+      "url": "https://github.com/PalisadoesFoundation/talawa-api/pull/2032",
+      "mergedAt": "2024-03-22T19:20:37Z"
+    },
+    {
+      "repo": "PalisadoesFoundation/talawa-api",
+      "number": 2219,
+      "title": " Test : Tests for src/resolvers/Mutation/updateAdvertisement.ts ",
+      "url": "https://github.com/PalisadoesFoundation/talawa-api/pull/2219",
+      "mergedAt": "2024-04-17T19:34:36Z"
+    },
+    {
+      "repo": "PalisadoesFoundation/talawa-api",
+      "number": 2254,
+      "title": "feat : Event agendas - Minor improvements and fixes ",
+      "url": "https://github.com/PalisadoesFoundation/talawa-api/pull/2254",
+      "mergedAt": "2024-04-22T19:29:11Z"
+    },
+    {
+      "repo": "zowe/zlux-app-server",
+      "number": 307,
+      "title": "Updating the readme with better instructions and swift development.",
+      "url": "https://github.com/zowe/zlux-app-server/pull/307",
+      "mergedAt": "2024-08-16T00:08:33Z"
+    },
+    {
+      "repo": "ubiquity/work.ubq.fi",
+      "number": 139,
+      "title": "feat: allow third click to disable sorting (fixes #132)",
+      "url": "https://github.com/ubiquity/work.ubq.fi/pull/139",
+      "mergedAt": "2024-10-26T23:04:21Z"
+    },
+    {
+      "repo": "kubearmor/KubeArmor",
+      "number": 1937,
+      "title": "fix(build): inject Build Info into systemd package #1928",
+      "url": "https://github.com/kubearmor/KubeArmor/pull/1937",
+      "mergedAt": "2025-01-09T06:48:58Z"
+    },
+    {
+      "repo": "creativescala/doodle",
+      "number": 186,
+      "title": "Add Gradient Fill Support to Canvas Backend",
+      "url": "https://github.com/creativescala/doodle/pull/186",
+      "mergedAt": "2025-03-13T10:46:27Z"
+    },
+    {
+      "repo": "creativescala/doodle",
+      "number": 188,
+      "title": "WIP : Implement Gradient Stroke Support in Doodle ",
+      "url": "https://github.com/creativescala/doodle/pull/188",
+      "mergedAt": "2025-04-01T15:22:58Z"
+    },
+    {
+      "repo": "business4s/workflows4s",
+      "number": 103,
+      "title": "Git Ignore Updates : Adding folders which are not necessary in Git ignore ",
+      "url": "https://github.com/business4s/workflows4s/pull/103",
+      "mergedAt": "2025-05-30T20:05:57Z"
+    },
+    {
+      "repo": "business4s/workflows4s",
+      "number": 104,
+      "title": "Adding a new example : Course Registration Workflow ",
+      "url": "https://github.com/business4s/workflows4s/pull/104",
+      "mergedAt": "2025-06-03T10:36:18Z"
+    },
+    {
+      "repo": "business4s/workflows4s",
+      "number": 106,
+      "title": "Feature[GSOC] : Add Tyrian-based Web UI Scaffolding",
+      "url": "https://github.com/business4s/workflows4s/pull/106",
+      "mergedAt": "2025-06-05T09:34:35Z"
+    },
+    {
+      "repo": "business4s/workflows4s",
+      "number": 108,
+      "title": " Feature[GSOC] : Add Web API Module with Tapir REST Endpoints",
+      "url": "https://github.com/business4s/workflows4s/pull/108",
+      "mergedAt": "2025-06-12T18:54:59Z"
+    },
+    {
+      "repo": "business4s/workflows4s",
+      "number": 114,
+      "title": "Simplified Workflow Models and JSON Viewer for Demo",
+      "url": "https://github.com/business4s/workflows4s/pull/114",
+      "mergedAt": "2025-06-23T09:54:46Z"
+    },
+    {
+      "repo": "business4s/workflows4s",
+      "number": 119,
+      "title": "Refactor UI Code: Modular Components and Bulma Integration",
+      "url": "https://github.com/business4s/workflows4s/pull/119",
+      "mergedAt": "2025-07-07T08:55:08Z"
+    },
+    {
+      "repo": "business4s/workflows4s",
+      "number": 133,
+      "title": "Add Fly.io Deployment Configuration and GitHub Actions CI/CD",
+      "url": "https://github.com/business4s/workflows4s/pull/133",
+      "mergedAt": "2025-07-29T19:46:28Z"
+    },
+    {
+      "repo": "deveshidwivedi/AgriSense",
+      "number": 1,
+      "title": "Added stuff",
+      "url": "https://github.com/deveshidwivedi/AgriSense/pull/1",
+      "mergedAt": "2025-08-06T14:01:21Z"
+    },
+    {
+      "repo": "business4s/workflows4s",
+      "number": 151,
+      "title": "[GSOC 2025] : feat(api and ui) : Visualisations  ",
+      "url": "https://github.com/business4s/workflows4s/pull/151",
+      "mergedAt": "2025-09-05T14:22:46Z"
+    },
+    {
+      "repo": "business4s/workflows4s",
+      "number": 180,
+      "title": "(feat-ui) : Add instance filtering and pagination to web UI",
+      "url": "https://github.com/business4s/workflows4s/pull/180",
+      "mergedAt": "2025-12-30T10:01:14Z"
+    },
+    {
+      "repo": "NVIDIA-NeMo/Gym",
+      "number": 2438,
+      "title": "fix(openai_utils): accept hosted-tool responses api output items",
+      "url": "https://github.com/NVIDIA-NeMo/Gym/pull/2438",
+      "mergedAt": "2026-08-10T16:27:32Z"
+    },
+    {
+      "repo": "SakanaAI/ShinkaEvolve",
+      "number": 179,
+      "title": "fix(edit): validate Rust patches with stable rustfmt",
+      "url": "https://github.com/SakanaAI/ShinkaEvolve/pull/179",
+      "mergedAt": "2026-08-16T15:14:07Z"
+    },
+    {
+      "repo": "SakanaAI/ShinkaEvolve",
+      "number": 185,
+      "title": "fix(edit): keep EVOLVE-BLOCK-END marker on its own line for insertions",
+      "url": "https://github.com/SakanaAI/ShinkaEvolve/pull/185",
+      "mergedAt": "2026-08-17T09:34:37Z"
+    },
+    {
+      "repo": "NVIDIA-NeMo/Switchyard",
+      "number": 420,
+      "title": "fix(client): strip api-key and OpenAI org/project headers before forwarding",
+      "url": "https://github.com/NVIDIA-NeMo/Switchyard/pull/420",
+      "mergedAt": "2026-08-17T22:34:46Z"
+    },
+    {
+      "repo": "NVIDIA-NeMo/Switchyard",
+      "number": 370,
+      "title": "fix(translation): report content filter stops as Anthropic refusal",
+      "url": "https://github.com/NVIDIA-NeMo/Switchyard/pull/370",
+      "mergedAt": "2026-08-18T20:39:04Z"
+    },
+    {
+      "repo": "SakanaAI/ShinkaEvolve",
+      "number": 188,
+      "title": "fix(llm): key anthropic response parsing on block type",
+      "url": "https://github.com/SakanaAI/ShinkaEvolve/pull/188",
+      "mergedAt": "2026-08-21T13:07:37Z"
+    },
+    {
+      "repo": "NVIDIA-NeMo/Switchyard",
+      "number": 523,
+      "title": "fix(translation): keep Responses inline system and developer roles",
+      "url": "https://github.com/NVIDIA-NeMo/Switchyard/pull/523",
+      "mergedAt": "2026-08-25T15:50:04Z"
+    },
+    {
+      "repo": "mozilla-ai/any-llm",
+      "number": 1312,
+      "title": "fix: preserve fields the anthropic messages bridge dropped on encode",
+      "url": "https://github.com/mozilla-ai/any-llm/pull/1312",
+      "mergedAt": "2026-09-01T12:44:02Z"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "number": 39723,
+      "title": "fix(anthropic_responses): preserve Responses refusal blocks in Anthropic messages translation",
+      "url": "https://github.com/BerriAI/litellm/pull/39723",
+      "mergedAt": "2026-09-06T07:03:06Z"
+    },
+    {
+      "repo": "maximhq/bifrost",
+      "number": 6888,
+      "title": "fix: map Anthropic forced tool choice any to required on OpenAI egress",
+      "url": "https://github.com/maximhq/bifrost/pull/6888",
+      "mergedAt": "2026-09-07T06:59:00Z"
+    },
+    {
+      "repo": "NVIDIA-NeMo/labs-OO-Agents",
+      "number": 115,
+      "title": "fix(runtime): surface agent_call middleware bypass on sync agent methods",
+      "url": "https://github.com/NVIDIA-NeMo/labs-OO-Agents/pull/115",
+      "mergedAt": "2026-09-10T13:13:35Z"
+    },
+    {
+      "repo": "maximhq/bifrost",
+      "number": 7033,
+      "title": "[fix]: Gemini provider - preserve inline image and audio data in chat completions",
+      "url": "https://github.com/maximhq/bifrost/pull/7033",
+      "mergedAt": "2026-09-11T21:36:13Z"
+    },
+    {
+      "repo": "maximhq/bifrost",
+      "number": 7121,
+      "title": "fix: filter credential-bearing provider response headers by classifier",
+      "url": "https://github.com/maximhq/bifrost/pull/7121",
+      "mergedAt": "2026-09-13T15:36:29Z"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "number": 40121,
+      "title": "fix(responses): stream one lifecycle across MCP auto-execute rounds",
+      "url": "https://github.com/BerriAI/litellm/pull/40121",
+      "mergedAt": "2026-09-21T22:11:59Z"
+    },
+    {
+      "repo": "ogx-ai/ogx",
+      "number": 6615,
+      "title": "fix(anthropic): reject adaptive thinking in translation mode",
+      "url": "https://github.com/ogx-ai/ogx/pull/6615",
+      "mergedAt": "2026-09-25T22:36:44Z"
+    },
+    {
+      "repo": "64bit/async-openai",
+      "number": 590,
+      "title": "fix(chat): skip_serializing_if on ChatCompletionMessageToolCallChunk optional fields",
+      "url": "https://github.com/64bit/async-openai/pull/590",
+      "mergedAt": "2026-09-28T22:40:02Z"
+    },
+    {
+      "repo": "maximhq/bifrost",
+      "number": 7561,
+      "title": "fix(semanticcache): isolate cache entries by request family",
+      "url": "https://github.com/maximhq/bifrost/pull/7561",
+      "mergedAt": "2026-09-29T19:46:02Z"
+    },
+    {
+      "repo": "ai-dynamo/dynamo",
+      "number": 15101,
+      "title": "fix(multimodal): preserve URL path case in ImageLoader cache key",
+      "url": "https://github.com/ai-dynamo/dynamo/pull/15101",
+      "mergedAt": "2026-09-30T06:09:41Z"
+    },
+    {
+      "repo": "ai-dynamo/dynamo",
+      "number": 15797,
+      "title": "fix(frontend): report matched Anthropic stop sequences",
+      "url": "https://github.com/ai-dynamo/dynamo/pull/15797",
+      "mergedAt": "2026-10-14T16:48:39Z"
+    },
+    {
+      "repo": "NVIDIA-NeMo/Switchyard",
+      "number": 623,
+      "title": "fix(translation): preserve OpenAI Chat refusal text",
+      "url": "https://github.com/NVIDIA-NeMo/Switchyard/pull/623",
+      "mergedAt": "2026-10-15T16:16:46Z"
+    },
+    {
+      "repo": "syun88/DevDay_Hackathon_search_home",
+      "number": 2,
+      "title": "Add English / Japanese language toggle",
+      "url": "https://github.com/syun88/DevDay_Hackathon_search_home/pull/2",
+      "mergedAt": "2026-10-18T04:59:30Z"
+    },
+    {
+      "repo": "syun88/DevDay_Hackathon_search_home",
+      "number": 5,
+      "title": "Add bilingual home-search agent with memory and map-first chat",
+      "url": "https://github.com/syun88/DevDay_Hackathon_search_home/pull/5",
+      "mergedAt": "2026-10-18T07:18:12Z"
+    },
+    {
+      "repo": "syun88/DevDay_Hackathon_search_home",
+      "number": 16,
+      "title": "Improve search accuracy and distinguish flexible alternatives",
+      "url": "https://github.com/syun88/DevDay_Hackathon_search_home/pull/16",
+      "mergedAt": "2026-10-18T08:06:44Z"
+    },
+    {
+      "repo": "syun88/DevDay_Hackathon_search_home",
+      "number": 21,
+      "title": "Bring the Vercel deployment setup onto main",
+      "url": "https://github.com/syun88/DevDay_Hackathon_search_home/pull/21",
+      "mergedAt": "2026-10-18T08:29:00Z"
+    },
+    {
+      "repo": "NVIDIA-NeMo/Switchyard",
+      "number": 1000,
+      "title": "fix(translation): preserve Anthropic server tools during reconstruction",
+      "url": "https://github.com/NVIDIA-NeMo/Switchyard/pull/1000",
+      "mergedAt": "2026-11-02T17:38:51Z"
+    },
+    {
+      "repo": "maximhq/bifrost",
+      "number": 8713,
+      "title": "fix: keep message-level cache_control on chat completion messages",
+      "url": "https://github.com/maximhq/bifrost/pull/8713",
+      "mergedAt": "2026-11-05T15:54:38Z"
+    },
+    {
+      "repo": "obi1kenobi/cargo-semver-checks",
+      "number": 1812,
+      "title": "Add minor lint: `trait_method_with_default_added`",
+      "url": "https://github.com/obi1kenobi/cargo-semver-checks/pull/1812",
+      "mergedAt": "2026-11-24T21:45:47Z"
+    },
+    {
+      "repo": "obi1kenobi/cargo-semver-checks",
+      "number": 1838,
+      "title": "Add minor lint: `trait_associated_type_with_default_added`",
+      "url": "https://github.com/obi1kenobi/cargo-semver-checks/pull/1838",
+      "mergedAt": "2026-11-29T18:53:51Z"
+    },
+    {
+      "repo": "obi1kenobi/cargo-semver-checks",
+      "number": 1848,
+      "title": "Add minor lint: `non_exhaustive_struct_pub_field_added`",
+      "url": "https://github.com/obi1kenobi/cargo-semver-checks/pull/1848",
+      "mergedAt": "2026-12-02T06:04:50Z"
+    }
+  ],
+  "repos": [
+    {
+      "fullName": "Atharva-Kanherkar/URLshortener",
+      "name": "URLshortener",
+      "url": "https://github.com/Atharva-Kanherkar/URLshortener",
+      "description": "An efficient URL shortener built with Node.js and MongoDB, allowing users to generate short links from long URLs. Features include click analytics to track link usage. Designed for developers seeking a lightweight and customizable solution for sharing links!",
+      "createdAt": "2023-12-08T15:03:32Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/lg-wiki",
+      "name": "lg-wiki",
+      "url": "https://github.com/Atharva-Kanherkar/lg-wiki",
+      "description": "",
+      "createdAt": "2023-12-19T06:09:12Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/WhatsGPT",
+      "name": "WhatsGPT",
+      "url": "https://github.com/Atharva-Kanherkar/WhatsGPT",
+      "description": "A simple WhatsappBot which responds to messages using whatsapp-web.js and OpenAI API. It's fun to use and simple project.",
+      "createdAt": "2023-12-26T19:52:37Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/Atharva-Kanherkar",
+      "name": "Atharva-Kanherkar",
+      "url": "https://github.com/Atharva-Kanherkar/Atharva-Kanherkar",
+      "description": "",
+      "createdAt": "2024-02-24T23:33:54Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/PasswordManager",
+      "name": "PasswordManager",
+      "url": "https://github.com/Atharva-Kanherkar/PasswordManager",
+      "description": "A CLI app to manage your passwords!",
+      "createdAt": "2024-05-21T12:15:03Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/portfolio",
+      "name": "portfolio",
+      "url": "https://github.com/Atharva-Kanherkar/portfolio",
+      "description": "My personal Portfolio. ",
+      "createdAt": "2024-11-08T08:22:37Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/TLE_Course_L2",
+      "name": "TLE_Course_L2",
+      "url": "https://github.com/Atharva-Kanherkar/TLE_Course_L2",
+      "description": "Documenting my course learnings for a better future understanding :)",
+      "createdAt": "2024-12-16T08:26:40Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/CalorieBurntPrediction",
+      "name": "CalorieBurntPrediction",
+      "url": "https://github.com/Atharva-Kanherkar/CalorieBurntPrediction",
+      "description": "ML model which predicts how many calories did you just burnt.",
+      "createdAt": "2025-03-01T07:13:27Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/ChainArena",
+      "name": "ChainArena",
+      "url": "https://github.com/Atharva-Kanherkar/ChainArena",
+      "description": "",
+      "createdAt": "2025-04-14T10:13:04Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/RedLead",
+      "name": "RedLead",
+      "url": "https://github.com/Atharva-Kanherkar/RedLead",
+      "description": "",
+      "createdAt": "2025-06-24T17:57:59Z",
+      "stars": 1
+    },
+    {
+      "fullName": "Atharva-Kanherkar/cp-31-sheet",
+      "name": "cp-31-sheet",
+      "url": "https://github.com/Atharva-Kanherkar/cp-31-sheet",
+      "description": "My solution of the cp-31 sheet by TLE eliminators ",
+      "createdAt": "2025-08-27T08:46:27Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/test-baseline-analyzer",
+      "name": "test-baseline-analyzer",
+      "url": "https://github.com/Atharva-Kanherkar/test-baseline-analyzer",
+      "description": "",
+      "createdAt": "2025-09-13T10:51:09Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/mental-health",
+      "name": "mental-health",
+      "url": "https://github.com/Atharva-Kanherkar/mental-health",
+      "description": "",
+      "createdAt": "2025-09-18T22:53:45Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/llm-practice",
+      "name": "llm-practice",
+      "url": "https://github.com/Atharva-Kanherkar/llm-practice",
+      "description": "",
+      "createdAt": "2026-01-03T19:27:31Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/rag-with-typescript",
+      "name": "rag-with-typescript",
+      "url": "https://github.com/Atharva-Kanherkar/rag-with-typescript",
+      "description": "",
+      "createdAt": "2026-01-31T09:12:07Z",
+      "stars": 1
+    },
+    {
+      "fullName": "Atharva-Kanherkar/new-portfolio",
+      "name": "new-portfolio",
+      "url": "https://github.com/Atharva-Kanherkar/new-portfolio",
+      "description": "",
+      "createdAt": "2026-02-16T11:36:08Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/agent-trace",
+      "name": "agent-trace",
+      "url": "https://github.com/Atharva-Kanherkar/agent-trace",
+      "description": "trace every bit of claude code. ",
+      "createdAt": "2026-02-23T15:25:23Z",
+      "stars": 5
+    },
+    {
+      "fullName": "agentclash/agentclash",
+      "name": "agentclash",
+      "url": "https://github.com/agentclash/agentclash",
+      "description": "Open-source agent eval platform for real-world tasks, comparisons, and regressions.",
+      "createdAt": "2026-03-04T19:40:33Z",
+      "stars": 40
+    },
+    {
+      "fullName": "agentclash/agentic-memory",
+      "name": "agentic-memory",
+      "url": "https://github.com/agentclash/agentic-memory",
+      "description": "Cognitive memory system for AI agents. Separate stores for semantic, episodic, and procedural memory. Multimodal embeddings via Gemini Embedding 2. Grounded in DeepMind AGI cognitive framework.",
+      "createdAt": "2026-03-22T09:54:48Z",
+      "stars": 5
+    },
+    {
+      "fullName": "agentclash/agentic-memory-support-demo",
+      "name": "agentic-memory-support-demo",
+      "url": "https://github.com/agentclash/agentic-memory-support-demo",
+      "description": "A support chatbot demo and deterministic benchmark for the agentic-memory SDK.",
+      "createdAt": "2026-04-01T11:16:17Z",
+      "stars": 0
+    },
+    {
+      "fullName": "agentclash/agentic-memory-long-context-bench",
+      "name": "agentic-memory-long-context-bench",
+      "url": "https://github.com/agentclash/agentic-memory-long-context-bench",
+      "description": "Synthetic long-context benchmark dataset generator for memory systems.",
+      "createdAt": "2026-04-01T11:36:53Z",
+      "stars": 1
+    },
+    {
+      "fullName": "agentclash/tokytics-website",
+      "name": "tokytics-website",
+      "url": "https://github.com/agentclash/tokytics-website",
+      "description": "",
+      "createdAt": "2026-04-07T21:08:44Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/review-checkpoint",
+      "name": "review-checkpoint",
+      "url": "https://github.com/Atharva-Kanherkar/review-checkpoint",
+      "description": "A Claude Code skill that enforces structured, self-reviewing implementation workflows. Contract first, code second.",
+      "createdAt": "2026-04-13T10:19:22Z",
+      "stars": 4
+    },
+    {
+      "fullName": "agentclash/homebrew-tap",
+      "name": "homebrew-tap",
+      "url": "https://github.com/agentclash/homebrew-tap",
+      "description": "Homebrew tap for AgentClash CLI",
+      "createdAt": "2026-04-14T15:02:40Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/e2b-go",
+      "name": "e2b-go",
+      "url": "https://github.com/Atharva-Kanherkar/e2b-go",
+      "description": "Unofficial Go SDK for E2B sandboxes",
+      "createdAt": "2026-04-23T08:20:26Z",
+      "stars": 1
+    },
+    {
+      "fullName": "Atharva-Kanherkar/grill-my-plan",
+      "name": "grill-my-plan",
+      "url": "https://github.com/Atharva-Kanherkar/grill-my-plan",
+      "description": "AI agent skill for stress-testing technical plans against code and engineering evidence",
+      "createdAt": "2026-05-01T13:18:50Z",
+      "stars": 1
+    },
+    {
+      "fullName": "Atharva-Kanherkar/agentclash-ci-demo-support-agent",
+      "name": "agentclash-ci-demo-support-agent",
+      "url": "https://github.com/Atharva-Kanherkar/agentclash-ci-demo-support-agent",
+      "description": "",
+      "createdAt": "2026-05-05T07:21:59Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/long-running-coding-agent",
+      "name": "long-running-coding-agent",
+      "url": "https://github.com/Atharva-Kanherkar/long-running-coding-agent",
+      "description": "Autonomous multi-PR coding-agent loop with plan grilling, fresh reviewers, and E2E validation",
+      "createdAt": "2026-05-06T08:40:04Z",
+      "stars": 1
+    },
+    {
+      "fullName": "Atharva-Kanherkar/voice-standup",
+      "name": "voice-standup",
+      "url": "https://github.com/Atharva-Kanherkar/voice-standup",
+      "description": "Local Codex plugin using OpenAI Realtime API for spoken 24-hour developer standups",
+      "createdAt": "2026-05-08T07:21:22Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/review-checkpoint-pr-review",
+      "name": "review-checkpoint-pr-review",
+      "url": "https://github.com/Atharva-Kanherkar/review-checkpoint-pr-review",
+      "description": "",
+      "createdAt": "2026-05-08T19:37:55Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/repo-standup-skill",
+      "name": "repo-standup-skill",
+      "url": "https://github.com/Atharva-Kanherkar/repo-standup-skill",
+      "description": "",
+      "createdAt": "2026-05-21T08:27:32Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/voicey",
+      "name": "voicey",
+      "url": "https://github.com/Atharva-Kanherkar/voicey",
+      "description": "Real-time voice translation web app",
+      "createdAt": "2026-05-25T08:57:09Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/voicey-app",
+      "name": "voicey-app",
+      "url": "https://github.com/Atharva-Kanherkar/voicey-app",
+      "description": "Real-time voice translation web app",
+      "createdAt": "2026-05-25T09:08:25Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/chalkboard",
+      "name": "chalkboard",
+      "url": "https://github.com/Atharva-Kanherkar/chalkboard",
+      "description": "Open-source whiteboard-style explainer videos. Prompt → mp4. Self-host, MIT, free with local providers.",
+      "createdAt": "2026-06-01T10:48:30Z",
+      "stars": 22
+    },
+    {
+      "fullName": "agentclash/agent-skills",
+      "name": "agent-skills",
+      "url": "https://github.com/agentclash/agent-skills",
+      "description": "Portable AgentClash skills bundle — one-command install for Claude Code, Codex, Cursor, OpenClaw, Hermes, and OpenCode",
+      "createdAt": "2026-06-02T19:08:12Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/learnframe",
+      "name": "learnframe",
+      "url": "https://github.com/Atharva-Kanherkar/learnframe",
+      "description": "YouTube-first learning SDK for transcript extraction, low-cost LLM study artifacts, timestamped QA, and embeddable video learning surfaces",
+      "createdAt": "2026-06-04T17:34:46Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/seo-research-blog-skill",
+      "name": "seo-research-blog-skill",
+      "url": "https://github.com/Atharva-Kanherkar/seo-research-blog-skill",
+      "description": "Portable agent skill for researched SEO blog writing with citations and no em dashes",
+      "createdAt": "2026-06-11T12:29:21Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/proofswe",
+      "name": "proofswe",
+      "url": "https://github.com/Atharva-Kanherkar/proofswe",
+      "description": "An open benchmark for coding agents, built from real developer sessions instead of synthetic tasks. Measures whether a model's work survives in tasks that have no oracle.",
+      "createdAt": "2026-06-13T11:28:59Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/portfolio-site",
+      "name": "portfolio-site",
+      "url": "https://github.com/Atharva-Kanherkar/portfolio-site",
+      "description": "",
+      "createdAt": "2026-06-13T21:33:00Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/proofswe-corpus",
+      "name": "proofswe-corpus",
+      "url": "https://github.com/Atharva-Kanherkar/proofswe-corpus",
+      "description": "Open, reproducible task corpus for the proofswe benchmark: real developer sessions on public repos.",
+      "createdAt": "2026-06-17T07:19:55Z",
+      "stars": 0
+    },
+    {
+      "fullName": "agentclash/agentclash-evals",
+      "name": "agentclash-evals",
+      "url": "https://github.com/agentclash/agentclash-evals",
+      "description": "Local pre-deploy agent eval SDKs for AgentClash",
+      "createdAt": "2026-06-24T14:04:59Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/datasmith",
+      "name": "datasmith",
+      "url": "https://github.com/Atharva-Kanherkar/datasmith",
+      "description": "Provider-agnostic Agentic Self-Instruct SDK and CLI with OpenTelemetry trace ingestion",
+      "createdAt": "2026-06-28T08:27:43Z",
+      "stars": 1
+    },
+    {
+      "fullName": "Atharva-Kanherkar/cs224n",
+      "name": "cs224n",
+      "url": "https://github.com/Atharva-Kanherkar/cs224n",
+      "description": "Working through CS224N (Stanford NLP) concepts, hand-written, one exercise at a time",
+      "createdAt": "2026-07-02T15:03:11Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/anime-vocab-coach",
+      "name": "anime-vocab-coach",
+      "url": "https://github.com/Atharva-Kanherkar/anime-vocab-coach",
+      "description": "Learn Japanese from anime. Migaku, but free and open source. ",
+      "createdAt": "2026-07-02T18:05:45Z",
+      "stars": 1
+    },
+    {
+      "fullName": "Atharva-Kanherkar/advaita-vedanta-benchmark",
+      "name": "advaita-vedanta-benchmark",
+      "url": "https://github.com/Atharva-Kanherkar/advaita-vedanta-benchmark",
+      "description": "Research-grade benchmark for Advaita Vedānta doctrinal competence in LLMs",
+      "createdAt": "2026-07-08T09:42:10Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/bridge-harness",
+      "name": "bridge-harness",
+      "url": "https://github.com/Atharva-Kanherkar/bridge-harness",
+      "description": "The last coding agent you’ll ever need.",
+      "createdAt": "2026-07-12T13:27:32Z",
+      "stars": 5
+    },
+    {
+      "fullName": "Atharva-Kanherkar/learn-rust",
+      "name": "learn-rust",
+      "url": "https://github.com/Atharva-Kanherkar/learn-rust",
+      "description": "",
+      "createdAt": "2026-07-30T09:30:03Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/repo-to-book",
+      "name": "repo-to-book",
+      "url": "https://github.com/Atharva-Kanherkar/repo-to-book",
+      "description": "point an ai agent at a codebase, get an interactive book that teaches it using the repo’s real pull request history.",
+      "createdAt": "2026-08-11T07:19:00Z",
+      "stars": 2
+    },
+    {
+      "fullName": "Atharva-Kanherkar/hyperstack",
+      "name": "hyperstack",
+      "url": "https://github.com/Atharva-Kanherkar/hyperstack",
+      "description": "",
+      "createdAt": "2026-08-12T11:23:41Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/kairo",
+      "name": "kairo",
+      "url": "https://github.com/Atharva-Kanherkar/kairo",
+      "description": "Kairo is a dataset of real, reproducible bugs in production AI infrastructure, with executable environments, controls, exact failure traces, and verified fixes.",
+      "createdAt": "2026-08-13T06:37:21Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/privacyradar",
+      "name": "privacyradar",
+      "url": "https://github.com/Atharva-Kanherkar/privacyradar",
+      "description": "live inventory of what data companies take from privacy policies",
+      "createdAt": "2026-08-13T18:01:27Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/topic-to-book",
+      "name": "topic-to-book",
+      "url": "https://github.com/Atharva-Kanherkar/topic-to-book",
+      "description": "Turn any topic into an interactive, paginated interview-prep book: theory, hand-drawn figures, practice sheets after every chapter, follow-up ladders, mock rounds, and a self-scoring exam. An agent skill for Claude Code, Codex, Cursor, and OpenCode.",
+      "createdAt": "2026-08-20T09:20:53Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/swarm-line-pr-review",
+      "name": "swarm-line-pr-review",
+      "url": "https://github.com/Atharva-Kanherkar/swarm-line-pr-review",
+      "description": "Cursor skill for adjudicated multi-agent line-level pull request reviews",
+      "createdAt": "2026-08-20T15:34:04Z",
+      "stars": 1
+    },
+    {
+      "fullName": "Atharva-Kanherkar/muse-box",
+      "name": "muse-box",
+      "url": "https://github.com/Atharva-Kanherkar/muse-box",
+      "description": "Spotify, but way cooler",
+      "createdAt": "2026-08-21T12:06:24Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/proofstop",
+      "name": "proofstop",
+      "url": "https://github.com/Atharva-Kanherkar/proofstop",
+      "description": "Research into cost-aware early exit for verifiable reasoning, with explicit accounting for probing and verification.",
+      "createdAt": "2026-10-12T11:50:04Z",
+      "stars": 0
+    },
+    {
+      "fullName": "Atharva-Kanherkar/security-hunt",
+      "name": "security-hunt",
+      "url": "https://github.com/Atharva-Kanherkar/security-hunt",
+      "description": "Agent skill that finds real, verified security bugs: hunt, prove, falsify, report only survivors.",
+      "createdAt": "2026-11-06T07:08:19Z",
+      "stars": 1
+    },
+    {
+      "fullName": "Atharva-Kanherkar/pr-notes",
+      "name": "pr-notes",
+      "url": "https://github.com/Atharva-Kanherkar/pr-notes",
+      "description": "Agent skill: a plan note before the code, PR notes after it, and a zero-dependency CI check for every pull request",
+      "createdAt": "2026-11-10T10:54:22Z",
+      "stars": 0
+    },
+    {
+      "fullName": "agentclash/agentclash-claude-plugin",
+      "name": "agentclash-claude-plugin",
+      "url": "https://github.com/agentclash/agentclash-claude-plugin",
+      "description": "AgentClash regression testing plugin and marketplace for Claude Code",
+      "createdAt": "2026-11-17T19:36:50Z",
+      "stars": 0
+    }
+  ]
+}
